@@ -1,2 +1,3 @@
 Welcome to the NovitaDewi27.github.io wiki!
-![WhatsApp Image 2023-03-18 at 12 50 04 PM](https://user-images.githubusercontent.com/128190712/226085383-6bb1e895-6cbc-459d-9932-ae309949d861.jpeg)
+![pp](https://user-images.githubusercontent.com/128190712/226085885-d5a52fb2-7875-48a7-950a-0c110f707507.jpeg)
+
